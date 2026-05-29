@@ -1,5 +1,3 @@
-import React from 'react'
-
 function about() {
   return (
     <div className='w-full bg-white text-black flex h-screen justify-center items-center gap-2.5 flex-col'>
