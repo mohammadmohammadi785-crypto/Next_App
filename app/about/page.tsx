@@ -1,4 +1,5 @@
-function about() {
+async function about() {
+  await new Promise((resolve) => setTimeout(resolve, 1000));
   return (
     <div className='w-full flex h-screen justify-center items-center gap-2.5 flex-col'>
       <div className='w-1/2 h-1/2 flex flex-col gap-2.5 border rounded-md p-5'>
