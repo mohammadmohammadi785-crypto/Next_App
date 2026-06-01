@@ -18,7 +18,11 @@ export default function page() {
           type="text"
           placeholder="Enter your LastName"
         />
-
+        <input
+          className="w-full p-2 border rounded-md"
+          type="text"
+          placeholder="Enter your Email"
+        />
         <input
           className="w-full p-2 border rounded-md"
           type="number"
